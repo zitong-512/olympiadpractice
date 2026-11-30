@@ -1,0 +1,5 @@
+Mihai Oltean, Fruits-360 dataset, 2017-
+https://github.com/fruits-360/fruits-360-100x100
+Revision: bed1c24ee70de1569272de3882fbde88211c08b5
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Original image files; renamed locally to include the variety. Official Training/Test split preserved.
